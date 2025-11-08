@@ -1,0 +1,9 @@
+CREATE TABLE pedido (
+    id_pedido INT AUTO_INCREMENT PRIMARY KEY,
+    descricao VARCHAR(150) NOT NULL,
+    valor FLOAT NOT NULL,
+    createdAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updatedAt TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    fk_usuario INT,
+    FOREIGN KEY (fk_usuario) REFERENCES usuario(id_usuario)
+);
